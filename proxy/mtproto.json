@@ -4,24 +4,24 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "Speed-speed.co.uk.",
-            "port": "443",
-            "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-            "name": "@ProxyMTProto_tel|\ud83c\uddeb\ud83c\uddee"
+            "server": "exiscos.co.uk.",
+            "port": "8443",
+            "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+            "name": "@ProxyMTProto_tel|\ud83c\udde9\ud83c\uddea"
         },
-        "link": "https:\/\/t.me\/proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d&@ProxyMTProto_tel|\ud83c\uddeb\ud83c\uddee"
+        "link": "https:\/\/t.me\/proxy?server=exiscos.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ&@ProxyMTProto_tel|\ud83c\udde9\ud83c\uddea"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "65.108.123.76",
-            "port": "443",
-            "secret": "dd79e7010200010007f0030386e24c3add",
-            "name": "@proxymaann|\ud83c\uddeb\ud83c\uddee"
+            "server": "whatsyourname.laniva.ir",
+            "port": "8443",
+            "secret": "1603010200010001fc030386e24c3add",
+            "name": "@proxymaann|\ud83c\udde9\ud83c\uddea"
         },
-        "link": "https:\/\/t.me\/proxy?server=65.108.123.76&port=443&secret=dd79e7010200010007f0030386e24c3add&@proxymaann|\ud83c\uddeb\ud83c\uddee"
+        "link": "https:\/\/t.me\/proxy?server=whatsyourname.laniva.ir&port=8443&secret=1603010200010001fc030386e24c3add&@proxymaann|\ud83c\udde9\ud83c\uddea"
     },
     {
         "scheme": "https",
@@ -37,60 +37,96 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "87.248.144.151",
-            "port": "8880",
-            "secret": "3RYDAQIAAQAB_AMDhuJMOt0",
+            "server": "api.com.mur-mur.cv",
+            "port": "443",
+            "secret": "FgMBAgABAAH8AwOG4kw63Q==",
+            "name": "@jackalproxy|\ud83c\udde9\ud83c\uddea"
+        },
+        "link": "https:\/\/t.me\/proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q==&@jackalproxy|\ud83c\udde9\ud83c\uddea"
+    },
+    {
+        "scheme": "https",
+        "host": "t.me",
+        "path": "\/proxy",
+        "query": {
+            "server": "176.117.107.179",
+            "port": "443",
+            "secret": "dd27729feca8dbcd8008c3fa4f12d92793",
             "name": "@Lion_MTProto|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=87.248.144.151&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0&@Lion_MTProto|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=176.117.107.179&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793&@Lion_MTProto|\ud83c\uddee\ud83c\uddf7"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "ccc.horizon555.co.uk",
-            "port": "8443",
-            "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-            "name": "@ProxyMTProto|\ud83c\udde9\ud83c\uddea"
+            "server": "hope.fastprx.co.uk",
+            "port": "2082",
+            "secret": "76a2652b198f51c549fc328176180bb6",
+            "name": "@Lion_MTProto|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=ccc.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ&@ProxyMTProto|\ud83c\udde9\ud83c\uddea"
+        "link": "https:\/\/t.me\/proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6&@Lion_MTProto|\ud83c\uddee\ud83c\uddf7"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "5.222.28.90",
+            "server": "Hel-hi.co.uk.",
+            "port": "443",
+            "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+            "name": "@ProxyMTProto|\ud83c\uddeb\ud83c\uddee"
+        },
+        "link": "https:\/\/t.me\/proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d&@ProxyMTProto|\ud83c\uddeb\ud83c\uddee"
+    },
+    {
+        "scheme": "https",
+        "host": "t.me",
+        "path": "\/proxy",
+        "query": {
+            "server": "85.133.199.22",
             "port": "8443",
-            "secret": "dd104462821249bd7ac519130220c25d09",
+            "secret": "104462821249bd7ac519130220c25d09",
+            "name": "@FarahProxy|\ud83c\uddee\ud83c\uddf7"
+        },
+        "link": "https:\/\/t.me\/proxy?server=85.133.199.22&port=8443&secret=104462821249bd7ac519130220c25d09&@FarahProxy|\ud83c\uddee\ud83c\uddf7"
+    },
+    {
+        "scheme": "https",
+        "host": "t.me",
+        "path": "\/proxy",
+        "query": {
+            "server": "my.fastprx.co.uk",
+            "port": "2052",
+            "secret": "aea1191522c9b281d2633610a34e730d",
             "name": "@FarahProxy|\ud83c\uddeb\ud83c\uddee"
         },
-        "link": "https:\/\/t.me\/proxy?server=5.222.28.90&port=8443&secret=dd104462821249bd7ac519130220c25d09&@FarahProxy|\ud83c\uddeb\ud83c\uddee"
+        "link": "https:\/\/t.me\/proxy?server=my.fastprx.co.uk&port=2052&secret=aea1191522c9b281d2633610a34e730d&@FarahProxy|\ud83c\uddeb\ud83c\uddee"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "Rain.mur-mur.cv.",
+            "server": "rain.mur-mur.cv.",
             "port": "6600",
             "secret": "1320PuNyHw_LQKT_Y7XNJw",
             "name": "@Myporoxy|\ud83c\udde9\ud83c\uddea"
         },
-        "link": "https:\/\/t.me\/proxy?server=Rain.mur-mur.cv.&port=6600&secret=1320PuNyHw_LQKT_Y7XNJw&@Myporoxy|\ud83c\udde9\ud83c\uddea"
+        "link": "https:\/\/t.me\/proxy?server=rain.mur-mur.cv.&port=6600&secret=1320PuNyHw_LQKT_Y7XNJw&@Myporoxy|\ud83c\udde9\ud83c\uddea"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "3.ir.meli-n13.info",
+            "server": "mmdd.meli-n12.info",
             "port": "8443",
-            "secret": "104462821249bd7ac519130220c25d09",
+            "secret": "dd104462821249bd7ac519130220c25d09",
             "name": "@irproxy|\ud83c\udde9\ud83c\uddea"
         },
-        "link": "https:\/\/t.me\/proxy?server=3.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09&@irproxy|\ud83c\udde9\ud83c\uddea"
+        "link": "https:\/\/t.me\/proxy?server=mmdd.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09&@irproxy|\ud83c\udde9\ud83c\uddea"
     },
     {
         "scheme": "https",
@@ -121,48 +157,36 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "91.98.103.128",
-            "port": "8443",
-            "secret": "104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09",
-            "name": "@TelMTProto|\ud83c\udde9\ud83c\uddea"
+            "server": "176.117.107.149",
+            "port": "443",
+            "secret": "dd27729feca8dbcd8008c3fa4f12d92793",
+            "name": "@TelMTProto|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=91.98.103.128&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09&@TelMTProto|\ud83c\udde9\ud83c\uddea"
+        "link": "https:\/\/t.me\/proxy?server=176.117.107.149&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793&@TelMTProto|\ud83c\uddee\ud83c\uddf7"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "91.98.102.26",
-            "port": "8443",
-            "secret": "104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09",
-            "name": "@TelMTProto|\ud83c\udde9\ud83c\uddea"
-        },
-        "link": "https:\/\/t.me\/proxy?server=91.98.102.26&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09&@TelMTProto|\ud83c\udde9\ud83c\uddea"
-    },
-    {
-        "scheme": "https",
-        "host": "t.me",
-        "path": "\/proxy",
-        "query": {
-            "server": "9ui.ir",
-            "port": "465",
-            "secret": "eeba4032bb5b4ccb12dce4e927f5d1cab66d61696c2e746563686e6f6c6966652e636f6d",
+            "server": "185.84.157.28",
+            "port": "444",
+            "secret": "FgMBAgABAAH8AxOG4kw63Q==",
             "name": "@PlusMTProto|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=9ui.ir&port=465&secret=eeba4032bb5b4ccb12dce4e927f5d1cab66d61696c2e746563686e6f6c6966652e636f6d&@PlusMTProto|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=185.84.157.28&port=444&secret=FgMBAgABAAH8AxOG4kw63Q==&@PlusMTProto|\ud83c\uddee\ud83c\uddf7"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "5.222.20.144",
+            "server": "5.222.20.186",
             "port": "8443",
             "secret": "dd104462821249bd7ac519130220c25d09",
             "name": "@MTP_roto|\ud83c\uddeb\ud83c\uddee"
         },
-        "link": "https:\/\/t.me\/proxy?server=5.222.20.144&port=8443&secret=dd104462821249bd7ac519130220c25d09&@MTP_roto|\ud83c\uddeb\ud83c\uddee"
+        "link": "https:\/\/t.me\/proxy?server=5.222.20.186&port=8443&secret=dd104462821249bd7ac519130220c25d09&@MTP_roto|\ud83c\uddeb\ud83c\uddee"
     },
     {
         "scheme": "https",
